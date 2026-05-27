@@ -1,0 +1,44 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 # Network Security Scanner\
+\
+A fast, multi-threaded Python network scanner for educational and authorized security assessments.\
+\
+## Features\
+- Multi-threaded port scanning\
+- Service version detection (banner grabbing)\
+- Common security ports pre-configured\
+- JSON & CSV export\
+- Clean CLI with arguments\
+\
+## Installation\
+\
+```bash\
+git clone https://github.com/JoshuaJoestar270/network-security-scanner.git\
+cd network-security-scanner\
+\
+\
+How to Run\
+\
+# Basic scan on a target\
+python3 main.py 192.168.1.1\
+\
+# Scan specific ports\
+python3 main.py 192.168.1.1 -p 80,443,445,3389\
+\
+# Scan a range of ports with more threads and verbose output\
+python3 main.py scanme.nmap.org -p 1-1000 -t 200 -v\
+\
+# Export results to CSV\
+python3 main.py 192.168.1.1 -o csv\
+\
+\
+Make executable:\
+\
+chmod +x main.py\
+./main.py 192.168.1.1 -v}
